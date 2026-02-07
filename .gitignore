@@ -1,0 +1,16 @@
+# Ignore node modules everywhere
+node_modules/
+**/node_modules/
+
+# Ignore environment files in all folders
+.env
+**/.env
+.env.*
+**/.env.*
+
+# Frontend build output
+frontend/dist/
+
+# Editor/OS files
+.vscode/
+.DS_Store
